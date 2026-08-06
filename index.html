@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Image Editor</title>
+</head>
+<body>
+    <main class="app-container">
+        <!-- Main Layout: Left Column (Buttons + Preview) & Right Column (Filters Sidebar) -->
+        <section class="editor-layout">
+            
+            <!-- Left Column -->
+            <div class="left-column">
+                <!-- Action Buttons Header -->
+                <div class="actions-header">
+                    <label for="image-upload" class="btn btn-choose">Choose image</label>
+                    <input type="file" id="image-upload" accept="image/*" hidden>
+                    <button type="button" class="btn btn-reset">Reset</button>
+                    <button type="button" class="btn btn-download">Download</button>
+                </div>
+
+                <!-- Image Preview Canvas Box -->   
+                <div class="preview-box">
+                    <div class="placeholder-content">
+                        <svg class="placeholder-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                            <polyline points="21 15 16 10 5 21"></polyline>
+                        </svg>
+                        <p class="placeholder-text">No image chosen</p>
+                        
+                    </div>
+                    <canvas class="preview-image"></canvas>
+                </div>
+            </div>
+
+            <!-- Right Column: Filters Sidebar -->
+            <div class="filters-sidebar">
+                <h2 class="sidebar-title">Filters</h2>
+                <div class="filters">
+                </div>
+                <div class="preset">
+                </div>
+                 
+            </div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
